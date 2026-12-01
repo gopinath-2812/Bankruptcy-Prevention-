@@ -1,0 +1,8 @@
+{
+  "name": "bankruptcy-prevention",
+  "private": true,
+  "scripts": {
+    "postinstall": "python -m pip install -r requirements.txt",
+    "start": "python -m streamlit run APP1.py --server.address 0.0.0.0 --server.port 8501"
+  }
+}
